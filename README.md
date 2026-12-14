@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/pawanpks2018/DSA/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/pawanpks2018/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/pawanpks2018/DSA/tree/master/0131-palindrome-partitioning) |
+| [1844-replace-all-digits-with-characters](https://github.com/pawanpks2018/DSA/tree/master/1844-replace-all-digits-with-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
