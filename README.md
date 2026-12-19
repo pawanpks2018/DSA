@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/pawanpks2018/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/pawanpks2018/DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/pawanpks2018/DSA/tree/master/0217-contains-duplicate) |
+| [0260-single-number-iii](https://github.com/pawanpks2018/DSA/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/pawanpks2018/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/pawanpks2018/DSA/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/pawanpks2018/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/pawanpks2018/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/pawanpks2018/DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/pawanpks2018/DSA/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/pawanpks2018/DSA/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/pawanpks2018/DSA/tree/master/0287-find-the-duplicate-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pawanpks2018/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Hash Table
