@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pawanpks2018/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pawanpks2018/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pawanpks2018/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/pawanpks2018/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pawanpks2018/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pawanpks2018/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 ## Bit Manipulation
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/pawanpks2018/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/pawanpks2018/DSA/tree/master/0234-palindrome-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/pawanpks2018/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -202,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pawanpks2018/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/pawanpks2018/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
