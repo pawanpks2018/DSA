@@ -29,11 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/pawanpks2018/DSA/tree/master/0131-palindrome-partitioning) |
 | [1844-replace-all-digits-with-characters](https://github.com/pawanpks2018/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pawanpks2018/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pawanpks2018/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/pawanpks2018/DSA/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/pawanpks2018/DSA/tree/master/0131-palindrome-partitioning) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pawanpks2018/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pawanpks2018/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
 |  |
